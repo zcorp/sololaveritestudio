@@ -1,6 +1,32 @@
 [
   {
     "channelId": "UCMKA4ikuN34nvdgsfcru3iQ",
+    "videoId": "LGfbu3OlEYo",
+    "title": "Live FAUTEUIL JAUNE AVEC LE MAITRE AVATAR",
+    "description": "Made with Restream. Livestream on 30+ platforms at once via https://restream.io",
+    "thumbnail": "https://i1.ytimg.com/vi/LGfbu3OlEYo/hqdefault.jpg",
+    "insertedAt": {
+      "$date": "2026-12-06T17:31:29+00:00"
+    },
+    "updated": "2026-12-06T17:31:31+00:00",
+    "url": "https://www.youtube.com/watch?v=LGfbu3OlEYo",
+    "duration": null
+  },
+  {
+    "channelId": "UCMKA4ikuN34nvdgsfcru3iQ",
+    "videoId": "XD10eND0qNY",
+    "title": "Live FAUTEUIL JAUNE AVEC LE MAITRE AVATAR",
+    "description": "Made with Restream. Livestream on 30+ platforms at once via https://restream.io",
+    "thumbnail": "https://i1.ytimg.com/vi/XD10eND0qNY/hqdefault.jpg",
+    "insertedAt": {
+      "$date": "2026-12-06T17:24:21+00:00"
+    },
+    "updated": "2026-12-06T17:24:22+00:00",
+    "url": "https://www.youtube.com/watch?v=XD10eND0qNY",
+    "duration": null
+  },
+  {
+    "channelId": "UCMKA4ikuN34nvdgsfcru3iQ",
     "videoId": "gpKOYHLn-cw",
     "title": "FATAKI MBALA/ FERRE GOLA AKO BETA FALLY K.O NA 2027 APRES U-ARENA FERRE AZO KENDE STADE DE FRANCE",
     "description": "",
